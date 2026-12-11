@@ -1,0 +1,9 @@
+{
+  "job": "AX-LUMBOSACRAL",
+  "assetId": "urn:qualia:anatomy:medical-atlas:lumbosacral:adult-reference:female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2:r4",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Female-reference L4\u2013L5\u2013S1 with articulated total sacrum, coccyx and bilateral iliac attachment context. Both interbody discs contain native indexed solid nuclei. The system includes the paired zygapophyseal capsule envelopes, iliolumbar superior/inferior bands and sacroiliac anterior/interosseous bands, with measured canal and paired radicular cut evidence.",
+  "openScope": "Procedural teaching anatomy in a common register. Endplate inclinations, capsular seating and enthesis clearances are specific to the model. Same-plane modeled root exit area is comparable to the published cohort means, with more elongated superoinferior bounds. Selected signed routes are limited to the geometry and cut extents. Endplate material and rig limits are engineering demonstrations. Patient-specific alignment, applied ligament forces, variable loading and clinical validation remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave79\\ax-lumbosacral-iliolumbar-r4"
+}

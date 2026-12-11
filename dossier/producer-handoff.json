@@ -1,0 +1,2065 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "AX-LUMBOSACRAL",
+  "assetId": "urn:qualia:anatomy:medical-atlas:lumbosacral:adult-reference:female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2:r4",
+  "producer": "w79-p8-ax-lumbosacral-iliolumbar",
+  "scope": "Female-reference L4\u2013L5\u2013S1 with articulated total sacrum, coccyx and bilateral iliac attachment context. Both interbody discs contain native indexed solid nuclei. The system includes the paired zygapophyseal capsule envelopes, iliolumbar superior/inferior bands and sacroiliac anterior/interosseous bands, with measured canal and paired radicular cut evidence.",
+  "openScope": "Procedural teaching anatomy in a common register. Endplate inclinations, capsular seating and enthesis clearances are specific to the model. Same-plane modeled root exit area is comparable to the published cohort means, with more elongated superoinferior bounds. Selected signed routes are limited to the geometry and cut extents. Endplate material and rig limits are engineering demonstrations. Patient-specific alignment, applied ligament forces, variable loading and clinical validation remain open.",
+  "canonicalSlug": "female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2",
+  "candidateRun": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit",
+  "package": {
+    "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2.hmc",
+    "sha256": "57c3d1b2d7b351d12b620de2a1a928ced28480de3815b74808ceb58b8634f863",
+    "bytes": 39001376
+  },
+  "strict": {
+    "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/strict/female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2.hmc",
+    "sha256": "57c3d1b2d7b351d12b620de2a1a928ced28480de3815b74808ceb58b8634f863",
+    "bytes": 39001376
+  },
+  "reopenMatch": true,
+  "primarySha256": "4ec734b3936a0a212217949e6b5eb6e74505850bec486bf88b12d2265ca1f2ea",
+  "primary": {
+    "meshTriangles": 59168,
+    "meshVertices": 29650,
+    "coordinateWeldedVertices": 29586,
+    "coordinateWeldedEdges": 88752,
+    "coordinateWeldedEulerCharacteristic": 2,
+    "hasHolo": true,
+    "hasSdfb": true,
+    "hasCbld": true,
+    "hasSkl2": true,
+    "hasAref": false,
+    "boundaryEdges": 0,
+    "nonmanifoldEdges": 0,
+    "unbalancedEdges": 0,
+    "degenerateFaces": 0,
+    "shells": [
+      {
+        "triangles": 3072,
+        "signedSixVolumeQuantized": 87999768983469
+      },
+      {
+        "triangles": 3072,
+        "signedSixVolumeQuantized": 87637071174459
+      },
+      {
+        "triangles": 21248,
+        "signedSixVolumeQuantized": 28428083156914
+      },
+      {
+        "triangles": 3200,
+        "signedSixVolumeQuantized": 7375581402433
+      },
+      {
+        "triangles": 3200,
+        "signedSixVolumeQuantized": 5424192624109
+      },
+      {
+        "triangles": 2048,
+        "signedSixVolumeQuantized": 972350754174
+      },
+      {
+        "triangles": 2560,
+        "signedSixVolumeQuantized": 916648957527
+      },
+      {
+        "triangles": 864,
+        "signedSixVolumeQuantized": 601100787708
+      },
+      {
+        "triangles": 2048,
+        "signedSixVolumeQuantized": 156467081730
+      },
+      {
+        "triangles": 2048,
+        "signedSixVolumeQuantized": 122492669970
+      },
+      {
+        "triangles": 1664,
+        "signedSixVolumeQuantized": 31835173074
+      },
+      {
+        "triangles": 1664,
+        "signedSixVolumeQuantized": 31833063769
+      },
+      {
+        "triangles": 1248,
+        "signedSixVolumeQuantized": 30003691821
+      },
+      {
+        "triangles": 1248,
+        "signedSixVolumeQuantized": 28923196864
+      },
+      {
+        "triangles": 1248,
+        "signedSixVolumeQuantized": 26132311378
+      },
+      {
+        "triangles": 1248,
+        "signedSixVolumeQuantized": 25492587198
+      },
+      {
+        "triangles": 1248,
+        "signedSixVolumeQuantized": 14023639834
+      },
+      {
+        "triangles": 1248,
+        "signedSixVolumeQuantized": 13668609281
+      },
+      {
+        "triangles": 1248,
+        "signedSixVolumeQuantized": 5528566110
+      },
+      {
+        "triangles": 1248,
+        "signedSixVolumeQuantized": 4926888857
+      },
+      {
+        "triangles": 1248,
+        "signedSixVolumeQuantized": 4641118624
+      },
+      {
+        "triangles": 1248,
+        "signedSixVolumeQuantized": 4006123413
+      }
+    ]
+  },
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:lumbosacral:adult-reference:female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2:r4#lumbosacral-vertebral-sacral-canal-continuity-lumen": {
+      "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+      "license": "CC BY-NC-ND 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "mode": "enclosed",
+      "member": "outputs/sections/l5-axial-69.json",
+      "sourceSha256": "b524cdf72a9bc07ee1d0dbd45c18d0870af07da3085d73cc0814a7a2f711e39e",
+      "genuineLumenTriangles": 520,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "triangles": 520,
+        "exactContourCentroids": 520,
+        "exactCentroidAreaMm2": 111.75058680134404,
+        "nativeAreaMm2": 111.7505868,
+        "centreMm": [
+          0.00489,
+          -76.08777,
+          -7.60282
+        ]
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l5-central-canal-positive-replay-separablefit.json",
+          "sha256": "3f0a279dd04ad865c9287c9e6f078122cc9c534e1778b10ee1334565fee63856",
+          "bytes": 1821
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-canal-and-foramen-cut-probes-separablefit/export/sections/l5-axial-69.json",
+          "sha256": "07d74266e629b426187677a3ed0d42b06a518d0c75de910892a78983a58ba7ba",
+          "bytes": 1473
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/sacrum-central-canal-positive-replay-separablefit.json",
+          "sha256": "95e7b3f4fce8268cb18ade14c534b99c84808978235f8a8b8dc9ab291bbc5f86",
+          "bytes": 1870
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-canal-and-foramen-cut-probes-separablefit/export/sections/sacrum-axial-105.json",
+          "sha256": "49ac9c7e0e829f92ddaa91d875c91d32e6ae8b811848d11cda500f0c31362506",
+          "bytes": 1477
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/axial-signed-route-separablefit.json",
+          "sha256": "4284d91ce154da5b876095e2de4ec1f188590be8921734210a646a85f118f84e",
+          "bytes": 5860
+        }
+      ],
+      "counterparts": [
+        {
+          "mode": "enclosed",
+          "member": "outputs/sections/sacrum-axial-105.json",
+          "sourceSha256": "e3946d343a332544ac869c931562e086d5ed3570690e7c693663377ac15b54d9",
+          "genuineLumenTriangles": 364,
+          "excludedBoundaryTriangles": 100,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "triangles": 464,
+            "exactContourCentroids": 364,
+            "exactCentroidAreaMm2": 118.57040401072928,
+            "nativeAreaMm2": 134.88539325,
+            "centreMm": [
+              0.28192,
+              -98.23464,
+              -8.23678
+            ]
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/sacrum-central-canal-positive-replay-separablefit.json",
+              "sha256": "95e7b3f4fce8268cb18ade14c534b99c84808978235f8a8b8dc9ab291bbc5f86",
+              "bytes": 1870
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-canal-and-foramen-cut-probes-separablefit/export/sections/sacrum-axial-105.json",
+              "sha256": "49ac9c7e0e829f92ddaa91d875c91d32e6ae8b811848d11cda500f0c31362506",
+              "bytes": 1477
+            }
+          ]
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:lumbosacral:adult-reference:female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2:r4#l5-s1-nucleus-pulposus-disc-chamber-lumen": {
+      "mode": "occupied-interface",
+      "member": "outputs/sections/l5-s1-enucleation.json",
+      "sourceSha256": "a399357be905aa2043a1cb5863f9c6c542bd87e99327fddf81342295f8aca0a8",
+      "genuineLumenTriangles": 2672,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "triangles": 2672,
+        "exactContourCentroids": 2672,
+        "exactCentroidAreaMm2": 108.37058785085806,
+        "nativeAreaMm2": 108.37058785,
+        "centreMm": [
+          0.09342,
+          -90.03384,
+          1.39183
+        ]
+      },
+      "intactPrimarySha256": "4ec734b3936a0a212217949e6b5eb6e74505850bec486bf88b12d2265ca1f2ea",
+      "intactTissueSourceSha256": "5fcb942146a98e07d6209c2be8727d334fe625226058fd60a66c2403d24c2577",
+      "intactTissueSection": "outputs/sections/l5-s1-full-optic.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:lumbosacral:adult-reference:female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2:r4#osseous-disc-facet-and-ligament-tissue",
+      "qualifiedIntactTissueTriangles": 2460,
+      "radialDepth": [
+        0,
+        0.55
+      ],
+      "registeredLocalMember": "outputs/registered-l5-s1/intact/disc-section-source.10d",
+      "registeredLocalSha256": "3da8ff4e8b7d7d23864410804c56998fb817d4f38019b057590f394ac4199a26",
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l5-s1-occupied-native-disc-proof-separablefit.json",
+        "sha256": "ff00b059135b56737a3c68bcbf6940113fa17f31efca7789a12b588f0e2575c8",
+        "bytes": 4439
+      },
+      "sameCoordinateInterfaceProof": {
+        "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l5-s1-occupied-native-disc-proof-separablefit.json",
+        "sha256": "ff00b059135b56737a3c68bcbf6940113fa17f31efca7789a12b588f0e2575c8",
+        "bytes": 4439
+      },
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l5-s1-occupied-native-disc-proof-separablefit.json",
+        "sha256": "ff00b059135b56737a3c68bcbf6940113fa17f31efca7789a12b588f0e2575c8",
+        "bytes": 4439
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l5-s1-occupied-native-disc-proof-separablefit.json",
+          "sha256": "ff00b059135b56737a3c68bcbf6940113fa17f31efca7789a12b588f0e2575c8",
+          "bytes": 4439
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l5-s1-cap-reconstruction-separablefit.json",
+          "sha256": "ab83f11c463eebea2c296c1cf7d3dfea1410ea775d4cb7acd4ba93685a01be69",
+          "bytes": 1503
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:lumbosacral:adult-reference:female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2:r4#l5-s1-intervertebral-foraminal-radicular-exit-lumen": {
+      "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+      "license": "CC BY-NC-ND 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "mode": "enclosed",
+      "side": "right",
+      "member": "outputs/sections/right-l5-s1-transverse-radicular-exit-3.json",
+      "sourceSha256": "e308fa81ef5a7fe4ed8bd28015d7b8e3642025c317c397100b4447dc6255ea4c",
+      "genuineLumenTriangles": 830,
+      "excludedBoundaryTriangles": 10,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "totalNativeTriangles": 840,
+        "countWithinPhysicalBoundary": 830,
+        "scoredAreaMm2": 122.64165513447456,
+        "nativeApertureAreaMm2": 123.27667234
+      },
+      "actualPhysicalSupport": {
+        "actualAreaMm2": 123.67440000000002,
+        "projectedBoundsYZMetres": [
+          [
+            -0.09742,
+            -0.07846
+          ],
+          [
+            -0.01196,
+            -0.00134
+          ]
+        ],
+        "superoinferiorHeightMm": 18.960000000000004,
+        "anteroposteriorWidthMm": 10.620000000000001,
+        "nativeProjectedBorderLengthMm": {
+          "right-capsule": 13.08,
+          "l5": 15.66,
+          "l5-s1-disc": 13.74,
+          "sacrum": 20.88
+        },
+        "gridPitchM": 6e-05,
+        "plane": [
+          -1.0,
+          0.0,
+          0.0,
+          -0.016
+        ],
+        "projectionCenterYZMetres": [
+          -0.085,
+          -0.008
+        ]
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/separablefit-short-compared-signed-real-exit-picks.json",
+          "sha256": "4e3d91d0926e407f6f38d0024bc9dcc92bcda6ce7c7943184902c6a81b492fdd",
+          "bytes": 15875
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-cut-separablefit-short-signed-exits/export/sections/right-l5-s1-transverse-radicular-exit-3.json",
+          "sha256": "84a2f9dd86446ed8f35bf7655895f2d3d673b28ea5f6e4e540d236982a500d53",
+          "bytes": 1465
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/separablefit-short-compared-signed-real-exit-picks.json",
+          "sha256": "4e3d91d0926e407f6f38d0024bc9dcc92bcda6ce7c7943184902c6a81b492fdd",
+          "bytes": 15875
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-cut-separablefit-short-signed-exits/export/sections/left-l5-s1-transverse-radicular-exit-3.json",
+          "sha256": "072156b75c27109f220a1556f7d651b27ab49f0243893b4d8229d94d3b91b953",
+          "bytes": 1464
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/separablefit-short-compared-signed-real-exit-picks.json",
+          "sha256": "4e3d91d0926e407f6f38d0024bc9dcc92bcda6ce7c7943184902c6a81b492fdd",
+          "bytes": 15875
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-cut-separablefit-short-signed-exits/export/sections/left-l5-s1-transverse-radicular-exit-7.json",
+          "sha256": "cbcd828dd1ca54ab49727bc36373751210b75371dc6828b8a2bfa37b399595fa",
+          "bytes": 1509
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/supervisor/independent-separablefit-short-native-compartment-caps.json",
+          "sha256": "c3634c1bc397ccc952041b784bdc9e3393f2e07b2c23eeceb44a541c033ff97d",
+          "bytes": 6442
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/bilateral-l5-s1-signed-ostial-routes-separablefit-short-pair.json",
+          "sha256": "71c939a974b2702cc6bfc674845ff11b81374f3a98d50f0e3226ce312246a254",
+          "bytes": 4368
+        }
+      ],
+      "counterparts": [
+        {
+          "mode": "enclosed",
+          "side": "left",
+          "member": "outputs/sections/left-l5-s1-transverse-radicular-exit-3.json",
+          "sourceSha256": "e308fa81ef5a7fe4ed8bd28015d7b8e3642025c317c397100b4447dc6255ea4c",
+          "genuineLumenTriangles": 816,
+          "excludedBoundaryTriangles": 12,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "totalNativeTriangles": 828,
+            "countWithinPhysicalBoundary": 817,
+            "scoredAreaMm2": 124.88286626163429,
+            "nativeApertureAreaMm2": 125.06878264
+          },
+          "actualPhysicalSupport": {
+            "actualAreaMm2": 125.33760000000001,
+            "projectedBoundsYZMetres": [
+              [
+                -0.09742,
+                -0.07846
+              ],
+              [
+                -0.01196,
+                -0.0014600000000000004
+              ]
+            ],
+            "superoinferiorHeightMm": 18.960000000000004,
+            "anteroposteriorWidthMm": 10.499999999999998,
+            "nativeProjectedBorderLengthMm": {
+              "left-capsule": 12.78,
+              "l5": 15.72,
+              "l5-s1-disc": 13.5,
+              "sacrum": 19.439999999999998
+            },
+            "gridPitchM": 6e-05,
+            "plane": [
+              1.0,
+              0.0,
+              0.0,
+              -0.016
+            ],
+            "projectionCenterYZMetres": [
+              -0.085,
+              -0.008
+            ]
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/separablefit-short-compared-signed-real-exit-picks.json",
+              "sha256": "4e3d91d0926e407f6f38d0024bc9dcc92bcda6ce7c7943184902c6a81b492fdd",
+              "bytes": 15875
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-cut-separablefit-short-signed-exits/export/sections/left-l5-s1-transverse-radicular-exit-3.json",
+              "sha256": "072156b75c27109f220a1556f7d651b27ab49f0243893b4d8229d94d3b91b953",
+              "bytes": 1464
+            }
+          ]
+        },
+        {
+          "mode": "enclosed",
+          "side": "left",
+          "member": "outputs/sections/left-l5-s1-transverse-radicular-exit-7.json",
+          "sourceSha256": "e308fa81ef5a7fe4ed8bd28015d7b8e3642025c317c397100b4447dc6255ea4c",
+          "genuineLumenTriangles": 863,
+          "excludedBoundaryTriangles": 31,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "totalNativeTriangles": 894,
+            "countWithinPhysicalBoundary": 863,
+            "scoredAreaMm2": 124.19665114801822,
+            "nativeApertureAreaMm2": 125.13882525
+          },
+          "actualPhysicalSupport": {
+            "actualAreaMm2": 124.27021735827233,
+            "projectedBoundsYZMetres": [
+              [
+                -0.09742,
+                -0.07846
+              ],
+              [
+                -0.01202,
+                -0.0024800000000000004
+              ]
+            ],
+            "superoinferiorHeightMm": 18.960000000000004,
+            "anteroposteriorWidthMm": 9.54,
+            "nativeProjectedBorderLengthMm": {
+              "left-capsule": 12.48,
+              "l5": 15.12,
+              "l5-s1-disc": 13.2,
+              "sacrum": 18.6
+            },
+            "gridPitchM": 6e-05,
+            "plane": [
+              0.9510565162951535,
+              0.0,
+              0.3090169943749474,
+              -0.011318183531280147
+            ],
+            "projectionCenterYZMetres": [
+              -0.085,
+              -0.008
+            ]
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/separablefit-short-compared-signed-real-exit-picks.json",
+              "sha256": "4e3d91d0926e407f6f38d0024bc9dcc92bcda6ce7c7943184902c6a81b492fdd",
+              "bytes": 15875
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-cut-separablefit-short-signed-exits/export/sections/left-l5-s1-transverse-radicular-exit-7.json",
+              "sha256": "cbcd828dd1ca54ab49727bc36373751210b75371dc6828b8a2bfa37b399595fa",
+              "bytes": 1509
+            }
+          ]
+        }
+      ],
+      "companionInputs": {
+        "registered-exits/pair-section-source.10d": {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-separablefit-short-pair/export/pair-section-source.10d",
+          "sha256": "e308fa81ef5a7fe4ed8bd28015d7b8e3642025c317c397100b4447dc6255ea4c",
+          "bytes": 340864
+        },
+        "registered-exits/pair.sdfb": {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-separablefit-short-pair/export/pair.sdfb",
+          "sha256": "e4306ff5a01c82499b52863b3997a0e83c9f2263a84c398c18ef529a74ea71b3",
+          "bytes": 225856
+        },
+        "sections/right-l5-s1-transverse-radicular-exit-3.json": {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-cut-separablefit-short-signed-exits/export/sections/right-l5-s1-transverse-radicular-exit-3.json",
+          "sha256": "84a2f9dd86446ed8f35bf7655895f2d3d673b28ea5f6e4e540d236982a500d53",
+          "bytes": 1465
+        },
+        "sections/left-l5-s1-transverse-radicular-exit-3.json": {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-cut-separablefit-short-signed-exits/export/sections/left-l5-s1-transverse-radicular-exit-3.json",
+          "sha256": "072156b75c27109f220a1556f7d651b27ab49f0243893b4d8229d94d3b91b953",
+          "bytes": 1464
+        },
+        "sections/left-l5-s1-transverse-radicular-exit-7.json": {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-cut-separablefit-short-signed-exits/export/sections/left-l5-s1-transverse-radicular-exit-7.json",
+          "sha256": "cbcd828dd1ca54ab49727bc36373751210b75371dc6828b8a2bfa37b399595fa",
+          "bytes": 1509
+        }
+      }
+    }
+  },
+  "planeReviews": {
+    "midsagittal-l4-l5-s1-promontory-discs": {
+      "member": "outputs/controls/midsagittal-l4-l5-s1-promontory-discs.json",
+      "reason": "Exact full native plane retained with neutral mixed/open component attribution."
+    },
+    "coronal-iliolumbar-ligaments-l5-s1-facets": {
+      "member": "outputs/controls/coronal-iliolumbar-ligaments-l5-s1-facets.json",
+      "reason": "Exact full native plane retained with neutral mixed/open component attribution."
+    },
+    "axial-l5-s1-disc-and-foramina": {
+      "member": "outputs/controls/axial-l5-s1-disc-and-foramina.json",
+      "reason": "Exact full native plane retained with neutral mixed/open component attribution."
+    }
+  },
+  "bothDiscInterfaces": {
+    "l4-l5": {
+      "mode": "occupied-interface",
+      "member": "outputs/sections/l4-l5-enucleation.json",
+      "sourceSha256": "df65a4b7bfbb8f82016c4c368b71373dab09c29272ad6fdf2bf87404fb33b5cd",
+      "genuineLumenTriangles": 2786,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "triangles": 2786,
+        "exactContourCentroids": 2786,
+        "exactCentroidAreaMm2": 122.5241519874642,
+        "nativeAreaMm2": 122.52415199,
+        "centreMm": [
+          0.09155,
+          -61.75495,
+          3.03833
+        ]
+      },
+      "intactPrimarySha256": "4ec734b3936a0a212217949e6b5eb6e74505850bec486bf88b12d2265ca1f2ea",
+      "intactTissueSourceSha256": "1cf3167d1baa8c35ef40d354256bceb3c9501f54d7f7f02855e026bb63fd85ab",
+      "intactTissueSection": "outputs/sections/l4-l5-full-optic.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:lumbosacral:adult-reference:female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2:r4#osseous-disc-facet-and-ligament-tissue",
+      "qualifiedIntactTissueTriangles": 2576,
+      "radialDepth": [
+        0,
+        0.55
+      ],
+      "registeredLocalMember": "outputs/registered-l4-l5/intact/disc-section-source.10d",
+      "registeredLocalSha256": "1631a8bdf53eae05f9e599644d5b0b5e58f18d77d26ff237c5cca38d8a1cdac1",
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l4-l5-occupied-native-disc-proof-separablefit.json",
+        "sha256": "ed185c072042c54221c5fd929d23e358d152acad8beedd46e5464896dd804204",
+        "bytes": 4450
+      },
+      "sameCoordinateInterfaceProof": {
+        "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l4-l5-occupied-native-disc-proof-separablefit.json",
+        "sha256": "ed185c072042c54221c5fd929d23e358d152acad8beedd46e5464896dd804204",
+        "bytes": 4450
+      },
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l4-l5-occupied-native-disc-proof-separablefit.json",
+        "sha256": "ed185c072042c54221c5fd929d23e358d152acad8beedd46e5464896dd804204",
+        "bytes": 4450
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l4-l5-occupied-native-disc-proof-separablefit.json",
+          "sha256": "ed185c072042c54221c5fd929d23e358d152acad8beedd46e5464896dd804204",
+          "bytes": 4450
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l4-l5-cap-reconstruction-separablefit.json",
+          "sha256": "2ac9e26393a2f2348fd092a9ede105f92ac05812df70fb2cca5461d9881e20f7",
+          "bytes": 1502
+        }
+      ]
+    },
+    "l5-s1": {
+      "mode": "occupied-interface",
+      "member": "outputs/sections/l5-s1-enucleation.json",
+      "sourceSha256": "a399357be905aa2043a1cb5863f9c6c542bd87e99327fddf81342295f8aca0a8",
+      "genuineLumenTriangles": 2672,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "triangles": 2672,
+        "exactContourCentroids": 2672,
+        "exactCentroidAreaMm2": 108.37058785085806,
+        "nativeAreaMm2": 108.37058785,
+        "centreMm": [
+          0.09342,
+          -90.03384,
+          1.39183
+        ]
+      },
+      "intactPrimarySha256": "4ec734b3936a0a212217949e6b5eb6e74505850bec486bf88b12d2265ca1f2ea",
+      "intactTissueSourceSha256": "5fcb942146a98e07d6209c2be8727d334fe625226058fd60a66c2403d24c2577",
+      "intactTissueSection": "outputs/sections/l5-s1-full-optic.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:lumbosacral:adult-reference:female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2:r4#osseous-disc-facet-and-ligament-tissue",
+      "qualifiedIntactTissueTriangles": 2460,
+      "radialDepth": [
+        0,
+        0.55
+      ],
+      "registeredLocalMember": "outputs/registered-l5-s1/intact/disc-section-source.10d",
+      "registeredLocalSha256": "3da8ff4e8b7d7d23864410804c56998fb817d4f38019b057590f394ac4199a26",
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l5-s1-occupied-native-disc-proof-separablefit.json",
+        "sha256": "ff00b059135b56737a3c68bcbf6940113fa17f31efca7789a12b588f0e2575c8",
+        "bytes": 4439
+      },
+      "sameCoordinateInterfaceProof": {
+        "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l5-s1-occupied-native-disc-proof-separablefit.json",
+        "sha256": "ff00b059135b56737a3c68bcbf6940113fa17f31efca7789a12b588f0e2575c8",
+        "bytes": 4439
+      },
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l5-s1-occupied-native-disc-proof-separablefit.json",
+        "sha256": "ff00b059135b56737a3c68bcbf6940113fa17f31efca7789a12b588f0e2575c8",
+        "bytes": 4439
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l5-s1-occupied-native-disc-proof-separablefit.json",
+          "sha256": "ff00b059135b56737a3c68bcbf6940113fa17f31efca7789a12b588f0e2575c8",
+          "bytes": 4439
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l5-s1-cap-reconstruction-separablefit.json",
+          "sha256": "ab83f11c463eebea2c296c1cf7d3dfea1410ea775d4cb7acd4ba93685a01be69",
+          "bytes": 1503
+        }
+      ]
+    }
+  },
+  "separateNativeMorphometry": {
+    "fixtureAngles": {
+      "plane": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "discRadialRayZM": [
+        -0.0017391587880326177,
+        0.004763028522129278
+      ],
+      "endplateLevelMetres": [
+        [
+          -0.09558818461966186,
+          -0.0861805601207673
+        ],
+        [
+          -0.097300598962394,
+          -0.08478332948057382
+        ]
+      ],
+      "discLowerUpperInclinationDeg": [
+        -14.754378022288666,
+        12.127650521211828
+      ],
+      "discWedgeAngleDeg": 26.882028543500496,
+      "rostralAnteriorSacralTangentM": [
+        [
+          -0.09991222636933961,
+          0.009983042302942868
+        ],
+        [
+          -0.10909497384337831,
+          0.004763172101275625
+        ]
+      ],
+      "anteriorSacralTangentFromAnteriorAxisDeg": 60.3842300322688,
+      "teachingPromontoryAngleDeg": 75.13860805455747
+    },
+    "standardParasagittalDimensions": {
+      "right": {
+        "actualAreaMm2": 123.67440000000002,
+        "projectedBoundsYZMetres": [
+          [
+            -0.09742,
+            -0.07846
+          ],
+          [
+            -0.01196,
+            -0.00134
+          ]
+        ],
+        "superoinferiorHeightMm": 18.960000000000004,
+        "anteroposteriorWidthMm": 10.620000000000001,
+        "nativeProjectedBorderLengthMm": {
+          "right-capsule": 13.08,
+          "l5": 15.66,
+          "l5-s1-disc": 13.74,
+          "sacrum": 20.88
+        },
+        "gridPitchM": 6e-05,
+        "plane": [
+          -1,
+          0.0,
+          0.0,
+          -0.016
+        ],
+        "projectionCenterYZMetres": [
+          -0.085,
+          -0.008
+        ]
+      },
+      "left": {
+        "actualAreaMm2": 125.33760000000001,
+        "projectedBoundsYZMetres": [
+          [
+            -0.09742,
+            -0.07846
+          ],
+          [
+            -0.01196,
+            -0.0014600000000000004
+          ]
+        ],
+        "superoinferiorHeightMm": 18.960000000000004,
+        "anteroposteriorWidthMm": 10.499999999999998,
+        "nativeProjectedBorderLengthMm": {
+          "left-capsule": 12.78,
+          "l5": 15.72,
+          "l5-s1-disc": 13.5,
+          "sacrum": 19.439999999999998
+        },
+        "gridPitchM": 6e-05,
+        "plane": [
+          1,
+          0.0,
+          0.0,
+          -0.016
+        ],
+        "projectionCenterYZMetres": [
+          -0.085,
+          -0.008
+        ]
+      }
+    },
+    "wholeToInterlevelPairMetres": 3.7478713302912147e-06,
+    "wholePairToRostralCropMetres": 1.5040278331054575e-06,
+    "exactBiologicalComparator": {
+      "study": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11700277/#tbl6",
+      "scope": "Population comparator, not donor calibration.",
+      "cohortMeanL5S1Left": {
+        "areaMm2": 124.38,
+        "sagittalAPmm": 8.81,
+        "NFH_mm": 15.33
+      },
+      "cohortMeanL5S1Right": {
+        "areaMm2": 124.93,
+        "sagittalAPmm": 9.03,
+        "NFH_mm": 15.14
+      }
+    },
+    "evidence": {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/morphometry-and-local-registration.json",
+      "sha256": "fd0777868e57be1c54814f22ce68e9d8c34b8d295ea2edd0fe647f875edca1b9",
+      "bytes": 7111
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/apposition_seats.py",
+      "sha256": "f1ea7f6f1d03d476c91ad0ad5ec2af29f707e99203c1a5a14c7082881dbcb02a",
+      "bytes": 2398
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/apposition_trial.py",
+      "sha256": "34de16402b51b422dda7333d291f784855aee4e50a58ce127659599e6cdee9f1",
+      "bytes": 2198
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/assembly.py",
+      "sha256": "b540d6f48eab3615e99e9bdd96c58839117b53fef0cb34f277cde36d8de71397",
+      "bytes": 5021
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/attachment_insertions.py",
+      "sha256": "5a256a9932ce7cb41443edd1987fdaa671970400a2774d0df459cb8edbc3051d",
+      "bytes": 3029
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/attachments.py",
+      "sha256": "7f70d9b4ad6b02c783566cdf96aa65ea5be11cdfd40e035177a9c1896643cc1c",
+      "bytes": 4000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/author.py",
+      "sha256": "6f5ea80d700b4de07f11feb33f0ae6a668b39028e38cf3659d7da06ef70bf83b",
+      "bytes": 5149
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/axial-signed-route-separablefit.json",
+      "sha256": "4284d91ce154da5b876095e2de4ec1f188590be8921734210a646a85f118f84e",
+      "bytes": 5860
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/balancedfit.py",
+      "sha256": "53584de0785b2c4ffe22522f08e29adc8cf2d693c3e8968694b3f6b871333079",
+      "bytes": 1533
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/bilateral-l5-s1-signed-ostial-routes-separablefit-short-pair.json",
+      "sha256": "71c939a974b2702cc6bfc674845ff11b81374f3a98d50f0e3226ce312246a254",
+      "bytes": 4368
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canal_proof.py",
+      "sha256": "dd831b4d9f104a7e74c43fce0602527cdb74205f8c97fc2a2b84b74ce901b26a",
+      "bytes": 2181
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/authorship.n3",
+      "sha256": "4d1ecb7cf5e59fb952ddcd30e67e7ae42035937f9af451dffdcc8d0b853a6dcb",
+      "bytes": 1151
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/compile-element.log",
+      "sha256": "fef5827e86b651e85ef13da91a37f578190e79e660c8835a5a4a2aeaa4cd4add",
+      "bytes": 889
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/compile-female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2.log",
+      "sha256": "06af1fac44c09bda2f5a888147db9bd8d24723bb6c7b9dfcfd89957149cc0e75",
+      "bytes": 1276
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/disc-0-UBERON.log",
+      "sha256": "6c4a5a1da330b183d20cbcff5c7bbb64d58110c2aac0d6ff77bc87a204eca442",
+      "bytes": 282
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/disc-1-UBERON.log",
+      "sha256": "6c4a5a1da330b183d20cbcff5c7bbb64d58110c2aac0d6ff77bc87a204eca442",
+      "bytes": 282
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/element-native-graph.log",
+      "sha256": "10bf5c8111e56101b9ae8d91a0cd1c0492a0c991f8e50220191a5b2a7214536b",
+      "bytes": 70380
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/element-rig-readback.log",
+      "sha256": "0ca0a7e47b45852cd0aa352ed0b81cda4db9996f898c3c91dc6d4f7f12662c93",
+      "bytes": 14270
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/element.n3",
+      "sha256": "3bfc6a4ed556fbaf30feaaab5826373a095d6c38720a69b8c021fc9df00c8783",
+      "bytes": 27232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/element.q42",
+      "sha256": "6c88de1a7f115f3bb6627975d55e3e827d97d794802d98403b0f37bf9122c793",
+      "bytes": 8343
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/element.shacl.ttl",
+      "sha256": "14f248b2566d23a13a5d1ff0f2a9df49f92b115e09a4068e45c84e28704719cc",
+      "bytes": 1329
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/element.shex",
+      "sha256": "5c58fa5440b1a892dd2533d3f5af46cdb5e14d3dca231535d2de9e35ea5e0585",
+      "bytes": 556
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/apposition_seats.py",
+      "sha256": "f1ea7f6f1d03d476c91ad0ad5ec2af29f707e99203c1a5a14c7082881dbcb02a",
+      "bytes": 2398
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/apposition_trial.py",
+      "sha256": "34de16402b51b422dda7333d291f784855aee4e50a58ce127659599e6cdee9f1",
+      "bytes": 2198
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/assembly.py",
+      "sha256": "b540d6f48eab3615e99e9bdd96c58839117b53fef0cb34f277cde36d8de71397",
+      "bytes": 5021
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/attachment_insertions.py",
+      "sha256": "5a256a9932ce7cb41443edd1987fdaa671970400a2774d0df459cb8edbc3051d",
+      "bytes": 3029
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/attachments.py",
+      "sha256": "7f70d9b4ad6b02c783566cdf96aa65ea5be11cdfd40e035177a9c1896643cc1c",
+      "bytes": 4000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/author.py",
+      "sha256": "6f5ea80d700b4de07f11feb33f0ae6a668b39028e38cf3659d7da06ef70bf83b",
+      "bytes": 5149
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/balancedfit.py",
+      "sha256": "53584de0785b2c4ffe22522f08e29adc8cf2d693c3e8968694b3f6b871333079",
+      "bytes": 1533
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/canal_proof.py",
+      "sha256": "dd831b4d9f104a7e74c43fce0602527cdb74205f8c97fc2a2b84b74ce901b26a",
+      "bytes": 2181
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/discs.py",
+      "sha256": "cb128d15b438021a6bdae4c0a9ce4bd304478d91887f31a38bcf8a1184124468",
+      "bytes": 5335
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/enable_separable_trial.py",
+      "sha256": "091cde96bdb942a6cb63694fd4c7328b28074c8f87faaff7ffc6967f5497246d",
+      "bytes": 1840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/exact_affine.py",
+      "sha256": "9c409b9104f2ddc23cc0c4904ab5d7173ac0f2d4ef62a1244476178c113cb7b8",
+      "bytes": 3439
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/finitefit.py",
+      "sha256": "805876d496f1c9805af870507884b2c87c69147e387a1f963e5a2c322945f471",
+      "bytes": 2282
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/flatfit.py",
+      "sha256": "012bd0b608e957f256606e7196934785344fb238a8fcb024d6ad28476f0171ed",
+      "bytes": 2346
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/flatfit_crossings.py",
+      "sha256": "74809454ef6d13d1c79e14d7a71c64fb189c68a33a23464937e9c4d0b6d72db3",
+      "bytes": 3774
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/foramen_gaps.py",
+      "sha256": "72452aaaf999a969cca3cb03f62747b021a7c7142cca086735eb2f1ec2958e53",
+      "bytes": 2256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/foramen_union.py",
+      "sha256": "e6fb61590656f6ceab693368e1b533a092e4241315cbdac2ad6fa8a1b85fcacc",
+      "bytes": 5214
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/measure_authoritative.py",
+      "sha256": "2de298fc644ec08f10301369c6ec43583a0315198159cdf3b79ea9bc6d2de70a",
+      "bytes": 4120
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/named_sections.py",
+      "sha256": "3ea4ed4413aa8be7ccc4688cdcd5b203c9a5c341e1734864e1644bd9abe3f182",
+      "bytes": 2040
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/narrowfit.py",
+      "sha256": "487fecad063dec5f9bbb60d4219d5368ed7554304acac5301a6361bf0151d8d9",
+      "bytes": 2363
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/native-cut-separablefit-short-signed-exits.vibe",
+      "sha256": "fd8e1b0f709f4e88d134875d07fb228157fc40fed73477f41a86de078ffec1b7",
+      "bytes": 4871
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/native-d-osseous.vibe",
+      "sha256": "59582ffc14d82df0442bbb97878aa425684786a61b8ce9b7ca94c061058e3bc3",
+      "bytes": 1071430
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/native-disc-section-full-separablefit.vibe",
+      "sha256": "43536ed4f9deb1e93509f4fb456a5a5f30e9ea81f3630d62bbf6f7ffdb1b747b",
+      "bytes": 2899
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/native-l4-l5-enucleation-separablefit.vibe",
+      "sha256": "c75105bfe1b3345a7d98163c13fcb9f50d51a52c2cf6c2482ab40ff8510084a0",
+      "bytes": 137559
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/native-l4-l5-full-optic-separablefit.vibe",
+      "sha256": "8160c9b71606d179b30e4fdff06c29d8ba867dfb67841eb61a0c9c4c006e86e6",
+      "bytes": 1974215
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/native-l4-l5-intact-separablefit.vibe",
+      "sha256": "7fca70904ebf53effb21b50ad50d670e653e603f158ccabd7992b50365b445cb",
+      "bytes": 69089
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/native-l5-canal-separablefit.vibe",
+      "sha256": "350e4c83d41600aa5d67c5610f17879f6c2443d2c824285a5bf2b2e332d21205",
+      "bytes": 95234
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/native-l5-s1-enucleation-separablefit.vibe",
+      "sha256": "466d10692015b3d037f84d592d7cf7de482697d91cece0cb6122cb05f3a224b4",
+      "bytes": 154932
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/native-l5-s1-full-optic-separablefit.vibe",
+      "sha256": "28f63f50b8ccfab31e9ae097c4cf7f3502b357c4f658e8482ad1ccaf5107bb41",
+      "bytes": 1974215
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/native-l5-s1-intact-separablefit.vibe",
+      "sha256": "43a54f1348e2890675b2211eb7c170db124aef49ecb1a7e7daf166474e6f282e",
+      "bytes": 86301
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/native-r4-separablefit-primary.vibe",
+      "sha256": "63061a97d34459a5a8943b38d30de86e6c9ef62451dfd30f28cae51da8ae2a7d",
+      "bytes": 1981626
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/native-sacrum-canal-separablefit.vibe",
+      "sha256": "585e4f853ab0c6648633dac06227d407130137e2d8e2d218c07d3190395d1edf",
+      "bytes": 770525
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/native-separablefit-pair-gross.vibe",
+      "sha256": "508cc844ea1101fda57bdf63794d4a20359886ab9246e8aa9168814280401b46",
+      "bytes": 1058348
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/native-separablefit-short-pair.vibe",
+      "sha256": "9fc0dbb15030fc1f9ad13efd04073b6d4b8d8ce422c5334e988d04f0daf68afb",
+      "bytes": 1059135
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/parts_diagnostics.py",
+      "sha256": "59fb9f9e9321d35e01a592ddeda46cbbb39fd462540c4cd416e02288ff42229b",
+      "bytes": 1159
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/portal_cap.py",
+      "sha256": "ba6b5bd36948da6212ed4f3c9ddc877b46d42659b4b69045a4e127908d128209",
+      "bytes": 6058
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/proofs.py",
+      "sha256": "5d9b068357193f012b5ff46ec4c3f842aa61d2baa17ebe6c0a3ce67c6de14c3c",
+      "bytes": 6851
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/release.py",
+      "sha256": "23ab95b882ea115c0a29312fcc1cbbf559e49cda3174b639c3ed412d3be6ebd5",
+      "bytes": 21726
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/routes.py",
+      "sha256": "2018404b9c26d4e2b13e6d63320d12bf3c6fe9883395eb99d88e5e815e294f2a",
+      "bytes": 5177
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/sections.py",
+      "sha256": "cb2217de3af0ac7311ebf677d1411317cf01952413538666a3f43a551a5f4e93",
+      "bytes": 10170
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/separablefit.py",
+      "sha256": "65f00056db39ade6ffea10f4770fd9fdfdf8e92bdbb64ca0e7b0b645912bc2ca",
+      "bytes": 375
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/strata.py",
+      "sha256": "0d917135f75f07d6165346f80756e8986580497dca88bd8562f46b086af34b59",
+      "bytes": 4920
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/verification.py",
+      "sha256": "1777c2b799e5993f724a023879a668aae8ee44571b2ce0488415701e9e00df0f",
+      "bytes": 964
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authoring/whole_contact_verification.py",
+      "sha256": "c5dbf8303793996a4c978775e52265f8bd7f89d860717e18c9a6ca277d26fba8",
+      "bytes": 4945
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/authorship.n3",
+      "sha256": "4d1ecb7cf5e59fb952ddcd30e67e7ae42035937f9af451dffdcc8d0b853a6dcb",
+      "bytes": 1151
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/controls/axial-l5-s1-disc-and-foramina.json",
+      "sha256": "f2dd82ce5acb2e897dee47fc926da9025f502251571ab6dd195a19c9abec09f3",
+      "bytes": 1097
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/controls/coronal-iliolumbar-ligaments-l5-s1-facets.json",
+      "sha256": "0884e6dc03121566186eda2c9c986cc16ba24b0de3f3ce930eef1603e48ae68d",
+      "bytes": 1095
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/controls/midsagittal-l4-l5-s1-promontory-discs.json",
+      "sha256": "7fc47e6a3c2e5c6a855cd79391342dac21f1ae2292377964b9403bba6ee96562",
+      "bytes": 1081
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/element.n3",
+      "sha256": "3bfc6a4ed556fbaf30feaaab5826373a095d6c38720a69b8c021fc9df00c8783",
+      "bytes": 27232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/element.q42",
+      "sha256": "6c88de1a7f115f3bb6627975d55e3e827d97d794802d98403b0f37bf9122c793",
+      "bytes": 8343
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/element.shacl.ttl",
+      "sha256": "14f248b2566d23a13a5d1ff0f2a9df49f92b115e09a4068e45c84e28704719cc",
+      "bytes": 1329
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/element.shex",
+      "sha256": "5c58fa5440b1a892dd2533d3f5af46cdb5e14d3dca231535d2de9e35ea5e0585",
+      "bytes": 556
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2.10d",
+      "sha256": "4ec734b3936a0a212217949e6b5eb6e74505850bec486bf88b12d2265ca1f2ea",
+      "bytes": 1131712
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2.q42",
+      "sha256": "ba7142bc44ffdbede821a48bb81023eee4f54606b521f0ce56baadacc0290892",
+      "bytes": 8343
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2.sdfb",
+      "sha256": "9ada74a36467c114f4869482f418e57193c3a3ca01a5503a7538c3585ab1f4f1",
+      "bytes": 318016
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/manifest.q42.yaml",
+      "sha256": "d4c4490639f6591a42df877c083bf5036ad44d74dd5811ef85c540e3662e4008",
+      "bytes": 626
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/native-model-validation.json",
+      "sha256": "7ef68c3a928ce98f460ed2ef1c4beb064f1f09ced124336e0da2fd3f3ff0be05",
+      "bytes": 7060
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/native-rig-and-promontory.json",
+      "sha256": "14662ca664a8557775d4fef73e13531eb2348139cf4620e337cc468f3e8aab7c",
+      "bytes": 15930
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/ontology-verification.json",
+      "sha256": "ecc2fadc043cdcf8166d6a6c3af17a426da639b0145faa8a428bf7628615ee25",
+      "bytes": 15533
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/physical-core/l4-l5.10d",
+      "sha256": "a38d7a2c2463c60ed8d015745583089f40cda3dbeece6541b28ecbe1e5af2b54",
+      "bytes": 21632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/physical-core/l5-s1.10d",
+      "sha256": "70f13a3b2462afeb24bb79eebde7f81059f27b5d1a7a0c28f8dabbde8e282e78",
+      "bytes": 21632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-exits/complete-pair-reference.10d",
+      "sha256": "86ac21f6baa0b0a3904320ff3945b8bff47d015cd07890c981238812bddfad91",
+      "bytes": 283584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-exits/pair-section-source.10d",
+      "sha256": "e308fa81ef5a7fe4ed8bd28015d7b8e3642025c317c397100b4447dc6255ea4c",
+      "bytes": 340864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-exits/pair.sdfb",
+      "sha256": "e4306ff5a01c82499b52863b3997a0e83c9f2263a84c398c18ef529a74ea71b3",
+      "bytes": 225856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-l4-l5/enucleation/disc-section-source.10d",
+      "sha256": "df65a4b7bfbb8f82016c4c368b71373dab09c29272ad6fdf2bf87404fb33b5cd",
+      "bytes": 271488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-l4-l5/enucleation/disc.sdfb",
+      "sha256": "f175d39d22bcdd39286548190f1ed1d8f551ab49846aba3da8ddae15f644f16e",
+      "bytes": 230464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-l4-l5/full-optic/disc-section-source.10d",
+      "sha256": "1cf3167d1baa8c35ef40d354256bceb3c9501f54d7f7f02855e026bb63fd85ab",
+      "bytes": 1031744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-l4-l5/full-optic/disc.sdfb",
+      "sha256": "103076255493fc60da968d9e0be54707c29a4e90d6bacb0b14996827af0cb0bd",
+      "bytes": 230464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-l4-l5/intact/disc-section-source.10d",
+      "sha256": "1631a8bdf53eae05f9e599644d5b0b5e58f18d77d26ff237c5cca38d8a1cdac1",
+      "bytes": 253056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-l4-l5/intact/disc.sdfb",
+      "sha256": "103076255493fc60da968d9e0be54707c29a4e90d6bacb0b14996827af0cb0bd",
+      "bytes": 230464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-l5/l5_canal-section-source.10d",
+      "sha256": "b524cdf72a9bc07ee1d0dbd45c18d0870af07da3085d73cc0814a7a2f711e39e",
+      "bytes": 237120
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-l5/l5_canal.sdfb",
+      "sha256": "28e9cded94f511031d9530112d1f5997ecbce6a784df54313863881501c1e5b5",
+      "bytes": 198208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-l5-s1/enucleation/disc-section-source.10d",
+      "sha256": "a399357be905aa2043a1cb5863f9c6c542bd87e99327fddf81342295f8aca0a8",
+      "bytes": 292224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-l5-s1/enucleation/disc.sdfb",
+      "sha256": "f7cb8e3028edb110068abd9ed8d3ae0e3f7b9b5ae60d904c8a59233a78173478",
+      "bytes": 246592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-l5-s1/full-optic/disc-section-source.10d",
+      "sha256": "5fcb942146a98e07d6209c2be8727d334fe625226058fd60a66c2403d24c2577",
+      "bytes": 1047872
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-l5-s1/full-optic/disc.sdfb",
+      "sha256": "3c741372d75d512fdfee3716ab3b7328c38db14700a80ac27c10cec21d11481e",
+      "bytes": 246592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-l5-s1/intact/disc-section-source.10d",
+      "sha256": "3da8ff4e8b7d7d23864410804c56998fb817d4f38019b057590f394ac4199a26",
+      "bytes": 273792
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-l5-s1/intact/disc.sdfb",
+      "sha256": "3c741372d75d512fdfee3716ab3b7328c38db14700a80ac27c10cec21d11481e",
+      "bytes": 246592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-sacrum/sacrum_canal-section-source.10d",
+      "sha256": "e3946d343a332544ac869c931562e086d5ed3570690e7c693663377ac15b54d9",
+      "bytes": 402304
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/registered-sacrum/sacrum_canal.sdfb",
+      "sha256": "f1947d28a12dc2f409f5efb22b2e6250e455236824455acf741695ee2b976aab",
+      "bytes": 198208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/sections/l4-l5-enucleation.json",
+      "sha256": "1fb1a52f794987042979e632f70ac4481d18f7d499c26b5765e874dbe8f645e1",
+      "bytes": 1467
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/sections/l4-l5-full-optic.json",
+      "sha256": "8690d51a398c806f33b14eb6941bc7899240242ca1d0aa4ea7fae54e55724a9f",
+      "bytes": 1097
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/sections/l4-l5-intact.json",
+      "sha256": "fa8491f1f771dacc7ab983faec4a503b200c47678a8f17daf61e289e6a48e95d",
+      "bytes": 1097
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/sections/l5-axial-69.json",
+      "sha256": "07d74266e629b426187677a3ed0d42b06a518d0c75de910892a78983a58ba7ba",
+      "bytes": 1473
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/sections/l5-s1-enucleation.json",
+      "sha256": "989a50f577c1f78b68cbd8047ebf561542de0f9a37f41f9fbaad8493901bc3fe",
+      "bytes": 1465
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/sections/l5-s1-full-optic.json",
+      "sha256": "b7c24691a655bd34eedea68d93083ad87dbc23913200c794e10bdc306c722e75",
+      "bytes": 1095
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/sections/l5-s1-intact.json",
+      "sha256": "dbca1e95c6012ede9fc0eb71b0953c10e5a373a0a45aceefefefec38be13acc1",
+      "bytes": 1095
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/sections/left-l5-s1-transverse-radicular-exit-3.json",
+      "sha256": "072156b75c27109f220a1556f7d651b27ab49f0243893b4d8229d94d3b91b953",
+      "bytes": 1464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/sections/left-l5-s1-transverse-radicular-exit-7.json",
+      "sha256": "cbcd828dd1ca54ab49727bc36373751210b75371dc6828b8a2bfa37b399595fa",
+      "bytes": 1509
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/sections/right-l5-s1-transverse-radicular-exit-3.json",
+      "sha256": "84a2f9dd86446ed8f35bf7655895f2d3d673b28ea5f6e4e540d236982a500d53",
+      "bytes": 1465
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/sections/sacrum-axial-105.json",
+      "sha256": "49ac9c7e0e829f92ddaa91d875c91d32e6ae8b811848d11cda500f0c31362506",
+      "bytes": 1477
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/source-chart-bones/coccyx.10d",
+      "sha256": "a0075c4d5c1b9980c82ae79e69cd553e914b4a9c82ed3139e3ef946e488373b7",
+      "bytes": 12992
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/source-chart-bones/l4.10d",
+      "sha256": "9f574f39c72e3e82570362fdda1b2eeb443cd6f80c231717990cb2e1bcd7d9a3",
+      "bytes": 39168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/source-chart-bones/l5.10d",
+      "sha256": "7de4aa272dc8a1f6fa15f7ac7267620b5c1d43f93667243e2710dd2d4058612c",
+      "bytes": 40256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/source-chart-bones/left_ilium_context.10d",
+      "sha256": "ff4c4fe842f6cb8b6088d01ab97f829a5c5522763d53639fa5bca5dff8f93102",
+      "bytes": 37696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/source-chart-bones/right_ilium_context.10d",
+      "sha256": "f1cfe661685c76aff927bbeb1bea16eee3c1745b5a5790bb4e5cdb203536abae",
+      "bytes": 37440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/source-chart-bones/sacrum.10d",
+      "sha256": "fc914ffc60f61956f5b831925e2ccfd277e84c3a33923c93f522f42f8277c165",
+      "bytes": 202240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/species.md",
+      "sha256": "d5d79618699cbf9626b2df28c35733d4f3ed1cad261291696f7987d5ef15c2a2",
+      "bytes": 987
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/axial-signed-route-separablefit.json",
+      "sha256": "4284d91ce154da5b876095e2de4ec1f188590be8921734210a646a85f118f84e",
+      "bytes": 5860
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/bilateral-l5-s1-signed-ostial-routes-separablefit-short-pair.json",
+      "sha256": "71c939a974b2702cc6bfc674845ff11b81374f3a98d50f0e3226ce312246a254",
+      "bytes": 4368
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/independent-separablefit-short-native-compartment-caps.json",
+      "sha256": "c3634c1bc397ccc952041b784bdc9e3393f2e07b2c23eeceb44a541c033ff97d",
+      "bytes": 6442
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/l4-l5-cap-reconstruction-separablefit.json",
+      "sha256": "2ac9e26393a2f2348fd092a9ede105f92ac05812df70fb2cca5461d9881e20f7",
+      "bytes": 1502
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/l4-l5-occupied-native-disc-proof-separablefit.json",
+      "sha256": "ed185c072042c54221c5fd929d23e358d152acad8beedd46e5464896dd804204",
+      "bytes": 4450
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/l5-axial-69.json",
+      "sha256": "07d74266e629b426187677a3ed0d42b06a518d0c75de910892a78983a58ba7ba",
+      "bytes": 1473
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/l5-central-canal-positive-replay-separablefit.json",
+      "sha256": "3f0a279dd04ad865c9287c9e6f078122cc9c534e1778b10ee1334565fee63856",
+      "bytes": 1821
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/l5-s1-cap-reconstruction-separablefit.json",
+      "sha256": "ab83f11c463eebea2c296c1cf7d3dfea1410ea775d4cb7acd4ba93685a01be69",
+      "bytes": 1503
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/l5-s1-occupied-native-disc-proof-separablefit.json",
+      "sha256": "ff00b059135b56737a3c68bcbf6940113fa17f31efca7789a12b588f0e2575c8",
+      "bytes": 4439
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/left-l5-s1-transverse-radicular-exit-3.json",
+      "sha256": "072156b75c27109f220a1556f7d651b27ab49f0243893b4d8229d94d3b91b953",
+      "bytes": 1464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/left-l5-s1-transverse-radicular-exit-7.json",
+      "sha256": "cbcd828dd1ca54ab49727bc36373751210b75371dc6828b8a2bfa37b399595fa",
+      "bytes": 1509
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/lumbosacral-native-material-and-radial-strata-separablefit.json",
+      "sha256": "e5d53414363a57911f9231ca8faa24618b705e261ba176bffddbdacfc46608d6",
+      "bytes": 4722
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/morphometry-and-local-registration.json",
+      "sha256": "fd0777868e57be1c54814f22ce68e9d8c34b8d295ea2edd0fe647f875edca1b9",
+      "bytes": 7111
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/right-l5-s1-transverse-radicular-exit-3.json",
+      "sha256": "84a2f9dd86446ed8f35bf7655895f2d3d673b28ea5f6e4e540d236982a500d53",
+      "bytes": 1465
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/sacrum-axial-105.json",
+      "sha256": "49ac9c7e0e829f92ddaa91d875c91d32e6ae8b811848d11cda500f0c31362506",
+      "bytes": 1477
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/sacrum-central-canal-positive-replay-separablefit.json",
+      "sha256": "95e7b3f4fce8268cb18ade14c534b99c84808978235f8a8b8dc9ab291bbc5f86",
+      "bytes": 1870
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/separablefit-crossings.json",
+      "sha256": "dcb62c36906bc00b49ef16cf40551f75600522eff165097369862eacd8736c1f",
+      "bytes": 2475
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/separablefit-short-compared-signed-real-exit-picks.json",
+      "sha256": "4e3d91d0926e407f6f38d0024bc9dcc92bcda6ce7c7943184902c6a81b492fdd",
+      "bytes": 15875
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/separablefit-whole-and-contact-verification.json",
+      "sha256": "d0308307b81a0c510c7c82ce75a91c2b21dcf700c25b0aab6bfae3aebaa59e55",
+      "bytes": 5231
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/target-reviews.json",
+      "sha256": "8ddc219ef384be5d4c7fa80d207b92d31d8de7a6a988dbc40ffc3db1502e97fa",
+      "bytes": 17967
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/export/verification/two-native-disc-interfaces-separablefit.json",
+      "sha256": "79922dc3d8af956094bc83d252733773ddb889fabc06fe2b9068c0d673cd7aac",
+      "bytes": 6076
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2-native-graph.log",
+      "sha256": "cfab45d3ec0802fce7bc0de7f2813544663187851fa202ec2c4fbb6b69f84a0f",
+      "bytes": 70509
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2-rig-readback.log",
+      "sha256": "bd64a2b814208f6b24d704e530e91ca4eb91d0b495d238fb98a7cbeb0e31d8ab",
+      "bytes": 14399
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2.hmc",
+      "sha256": "57c3d1b2d7b351d12b620de2a1a928ced28480de3815b74808ceb58b8634f863",
+      "bytes": 39001376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2.q42",
+      "sha256": "ba7142bc44ffdbede821a48bb81023eee4f54606b521f0ce56baadacc0290892",
+      "bytes": 8343
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/l5-FMA.log",
+      "sha256": "73a55a52f4b350e26609ba87dbd2d5f46e5f1f15e69f9a397aa1f606901e03e6",
+      "bytes": 248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/l5-UBERON.log",
+      "sha256": "c96e1ed36565b7aa2cd474ae7a1125a30280c4813ae80f38c5a785f6c6518c40",
+      "bytes": 240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/manifest.q42.yaml",
+      "sha256": "d4c4490639f6591a42df877c083bf5036ad44d74dd5811ef85c540e3662e4008",
+      "bytes": 626
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/member-verification.json",
+      "sha256": "fa79fcad836af380b709cfead77bb13d6d2cb3a6851c6cb88d46be65ad419446",
+      "bytes": 14686
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/native-model-validation.json",
+      "sha256": "7ef68c3a928ce98f460ed2ef1c4beb064f1f09ced124336e0da2fd3f3ff0be05",
+      "bytes": 7060
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/native-model.log",
+      "sha256": "0658fc1fece1067f9426b8696a640979df9b7ca844b760f6c22fbd2e172112fa",
+      "bytes": 32706
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/native-rig-and-promontory.json",
+      "sha256": "14662ca664a8557775d4fef73e13531eb2348139cf4620e337cc468f3e8aab7c",
+      "bytes": 15930
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/official-intact-optic-cold-replay.json",
+      "sha256": "24d3b9ad2d38c733b853ee7235ac554c6ff3a9332e3d79b54d5ae806e6099f81",
+      "bytes": 1383
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/ontology-verification.json",
+      "sha256": "ecc2fadc043cdcf8166d6a6c3af17a426da639b0145faa8a428bf7628615ee25",
+      "bytes": 15533
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/preview/front-view-assumed.png",
+      "sha256": "86c4fe4e82c5147003a6f29fde12454bce736100661853d84dd7654bc989b207",
+      "bytes": 517421
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/preview/index.html",
+      "sha256": "52897e533bd9de7bf6862d0794c825b95947d49a8cd5d81a3f9746960711e5c8",
+      "bytes": 2049197
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/preview/review-receipt.json",
+      "sha256": "ef72f30802ae94fb5d3aa35a6707a2626f15bbe592ba49dd275b494ba738b17a",
+      "bytes": 4071
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/preview/side-view-assumed.png",
+      "sha256": "d0248216d7217288cfbc1adec5d9b6717e4c0bff30bc2411910f85ef4eaa785d",
+      "bytes": 426344
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/preview/three-quarter-view-assumed.png",
+      "sha256": "9b877c34fd7bc3c966b89d3a4a27acafeeb510de08aeb0187a0a28828f0bfd94",
+      "bytes": 575644
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/preview.log",
+      "sha256": "079c2a41626dfe20deedfc3fb220fa827d28542826bc0ea3c6e2c1b8ab6d1b46",
+      "bytes": 140
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/produce.log",
+      "sha256": "d5f1861e6782336b5ac60682e0e8e8f5035e7abb4b5c253de5577cbb2c8d497b",
+      "bytes": 487
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/reopen.log",
+      "sha256": "ddbb705bd809438882b253344a85115fcf231bf14256127140e3663fb8e9ef89",
+      "bytes": 501
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/sacrum-FMA.log",
+      "sha256": "99ebeddf2dd0e0702c7278bdc7f71c0ba8ef728e6e2f865f6086e6bc33d616e5",
+      "bytes": 218
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/source.vibe",
+      "sha256": "7c7aa5dc8f2bc2690b44254e8983ee3b575552b9cbaeff0da9027e26849e605b",
+      "bytes": 10116
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/species.md",
+      "sha256": "d5d79618699cbf9626b2df28c35733d4f3ed1cad261291696f7987d5ef15c2a2",
+      "bytes": 987
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/strict/female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2.hmc",
+      "sha256": "57c3d1b2d7b351d12b620de2a1a928ced28480de3815b74808ceb58b8634f863",
+      "bytes": 39001376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/canonical-separablefit/verify.log",
+      "sha256": "cf2270fd389d842f30c5ba7fd5caf0cb1c26f34f0ade75f9a78107cedab920b6",
+      "bytes": 6198
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/discs.py",
+      "sha256": "cb128d15b438021a6bdae4c0a9ce4bd304478d91887f31a38bcf8a1184124468",
+      "bytes": 5335
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/enable_separable_trial.py",
+      "sha256": "091cde96bdb942a6cb63694fd4c7328b28074c8f87faaff7ffc6967f5497246d",
+      "bytes": 1840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/exact_affine.py",
+      "sha256": "9c409b9104f2ddc23cc0c4904ab5d7173ac0f2d4ef62a1244476178c113cb7b8",
+      "bytes": 3439
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/finitefit.py",
+      "sha256": "805876d496f1c9805af870507884b2c87c69147e387a1f963e5a2c322945f471",
+      "bytes": 2282
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/flatfit.py",
+      "sha256": "012bd0b608e957f256606e7196934785344fb238a8fcb024d6ad28476f0171ed",
+      "bytes": 2346
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/flatfit_crossings.py",
+      "sha256": "74809454ef6d13d1c79e14d7a71c64fb189c68a33a23464937e9c4d0b6d72db3",
+      "bytes": 3774
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/foramen_gaps.py",
+      "sha256": "72452aaaf999a969cca3cb03f62747b021a7c7142cca086735eb2f1ec2958e53",
+      "bytes": 2256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/foramen_union.py",
+      "sha256": "e6fb61590656f6ceab693368e1b533a092e4241315cbdac2ad6fa8a1b85fcacc",
+      "bytes": 5214
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l4-l5-cap-reconstruction-separablefit.json",
+      "sha256": "2ac9e26393a2f2348fd092a9ede105f92ac05812df70fb2cca5461d9881e20f7",
+      "bytes": 1502
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l4-l5-occupied-native-disc-proof-separablefit.json",
+      "sha256": "ed185c072042c54221c5fd929d23e358d152acad8beedd46e5464896dd804204",
+      "bytes": 4450
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l5-central-canal-positive-replay-separablefit.json",
+      "sha256": "3f0a279dd04ad865c9287c9e6f078122cc9c534e1778b10ee1334565fee63856",
+      "bytes": 1821
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l5-s1-cap-reconstruction-separablefit.json",
+      "sha256": "ab83f11c463eebea2c296c1cf7d3dfea1410ea775d4cb7acd4ba93685a01be69",
+      "bytes": 1503
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/l5-s1-occupied-native-disc-proof-separablefit.json",
+      "sha256": "ff00b059135b56737a3c68bcbf6940113fa17f31efca7789a12b588f0e2575c8",
+      "bytes": 4439
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/lumbosacral-native-material-and-radial-strata-separablefit.json",
+      "sha256": "e5d53414363a57911f9231ca8faa24618b705e261ba176bffddbdacfc46608d6",
+      "bytes": 4722
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/measure_authoritative.py",
+      "sha256": "2de298fc644ec08f10301369c6ec43583a0315198159cdf3b79ea9bc6d2de70a",
+      "bytes": 4120
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/morphometry-and-local-registration.json",
+      "sha256": "fd0777868e57be1c54814f22ce68e9d8c34b8d295ea2edd0fe647f875edca1b9",
+      "bytes": 7111
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/named_sections.py",
+      "sha256": "3ea4ed4413aa8be7ccc4688cdcd5b203c9a5c341e1734864e1644bd9abe3f182",
+      "bytes": 2040
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/narrowfit.py",
+      "sha256": "487fecad063dec5f9bbb60d4219d5368ed7554304acac5301a6361bf0151d8d9",
+      "bytes": 2363
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-canal-and-foramen-cut-probes-separablefit/export/sections/l5-axial-69.json",
+      "sha256": "07d74266e629b426187677a3ed0d42b06a518d0c75de910892a78983a58ba7ba",
+      "bytes": 1473
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-canal-and-foramen-cut-probes-separablefit/export/sections/sacrum-axial-105.json",
+      "sha256": "49ac9c7e0e829f92ddaa91d875c91d32e6ae8b811848d11cda500f0c31362506",
+      "bytes": 1477
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-cut-separablefit-short-signed-exits/export/sections/left-l5-s1-transverse-radicular-exit-3.json",
+      "sha256": "072156b75c27109f220a1556f7d651b27ab49f0243893b4d8229d94d3b91b953",
+      "bytes": 1464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-cut-separablefit-short-signed-exits/export/sections/left-l5-s1-transverse-radicular-exit-7.json",
+      "sha256": "cbcd828dd1ca54ab49727bc36373751210b75371dc6828b8a2bfa37b399595fa",
+      "bytes": 1509
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-cut-separablefit-short-signed-exits/export/sections/right-l5-s1-transverse-radicular-exit-3.json",
+      "sha256": "84a2f9dd86446ed8f35bf7655895f2d3d673b28ea5f6e4e540d236982a500d53",
+      "bytes": 1465
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-cut-separablefit-short-signed-exits/source.vibe",
+      "sha256": "fd8e1b0f709f4e88d134875d07fb228157fc40fed73477f41a86de078ffec1b7",
+      "bytes": 4871
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-d-osseous/export/coccyx.10d",
+      "sha256": "a0075c4d5c1b9980c82ae79e69cd553e914b4a9c82ed3139e3ef946e488373b7",
+      "bytes": 12992
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-d-osseous/export/l4.10d",
+      "sha256": "9f574f39c72e3e82570362fdda1b2eeb443cd6f80c231717990cb2e1bcd7d9a3",
+      "bytes": 39168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-d-osseous/export/l5.10d",
+      "sha256": "7de4aa272dc8a1f6fa15f7ac7267620b5c1d43f93667243e2710dd2d4058612c",
+      "bytes": 40256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-d-osseous/export/left_ilium_context.10d",
+      "sha256": "ff4c4fe842f6cb8b6088d01ab97f829a5c5522763d53639fa5bca5dff8f93102",
+      "bytes": 37696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-d-osseous/export/right_ilium_context.10d",
+      "sha256": "f1cfe661685c76aff927bbeb1bea16eee3c1745b5a5790bb4e5cdb203536abae",
+      "bytes": 37440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-d-osseous/export/sacrum.10d",
+      "sha256": "fc914ffc60f61956f5b831925e2ccfd277e84c3a33923c93f522f42f8277c165",
+      "bytes": 202240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-d-osseous/source.vibe",
+      "sha256": "59582ffc14d82df0442bbb97878aa425684786a61b8ce9b7ca94c061058e3bc3",
+      "bytes": 1071430
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-disc-section-full-separablefit/export/sections/axial-l5-s1-disc-and-foramina.json",
+      "sha256": "f2dd82ce5acb2e897dee47fc926da9025f502251571ab6dd195a19c9abec09f3",
+      "bytes": 1097
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-disc-section-full-separablefit/export/sections/coronal-iliolumbar-ligaments-l5-s1-facets.json",
+      "sha256": "0884e6dc03121566186eda2c9c986cc16ba24b0de3f3ce930eef1603e48ae68d",
+      "bytes": 1095
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-disc-section-full-separablefit/export/sections/l4-l5-enucleation.json",
+      "sha256": "1fb1a52f794987042979e632f70ac4481d18f7d499c26b5765e874dbe8f645e1",
+      "bytes": 1467
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-disc-section-full-separablefit/export/sections/l4-l5-full-optic.json",
+      "sha256": "8690d51a398c806f33b14eb6941bc7899240242ca1d0aa4ea7fae54e55724a9f",
+      "bytes": 1097
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-disc-section-full-separablefit/export/sections/l4-l5-intact.json",
+      "sha256": "fa8491f1f771dacc7ab983faec4a503b200c47678a8f17daf61e289e6a48e95d",
+      "bytes": 1097
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-disc-section-full-separablefit/export/sections/l5-s1-enucleation.json",
+      "sha256": "989a50f577c1f78b68cbd8047ebf561542de0f9a37f41f9fbaad8493901bc3fe",
+      "bytes": 1465
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-disc-section-full-separablefit/export/sections/l5-s1-full-optic.json",
+      "sha256": "b7c24691a655bd34eedea68d93083ad87dbc23913200c794e10bdc306c722e75",
+      "bytes": 1095
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-disc-section-full-separablefit/export/sections/l5-s1-intact.json",
+      "sha256": "dbca1e95c6012ede9fc0eb71b0953c10e5a373a0a45aceefefefec38be13acc1",
+      "bytes": 1095
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-disc-section-full-separablefit/export/sections/midsagittal-l4-l5-s1-promontory-discs.json",
+      "sha256": "7fc47e6a3c2e5c6a855cd79391342dac21f1ae2292377964b9403bba6ee96562",
+      "bytes": 1081
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-disc-section-full-separablefit/source.vibe",
+      "sha256": "43536ed4f9deb1e93509f4fb456a5a5f30e9ea81f3630d62bbf6f7ffdb1b747b",
+      "bytes": 2899
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-finitefit3-pair-gross/export/pair-reference.10d",
+      "sha256": "c9de71b1cce7a69f2a487b57a4ac30ba095a4665ae73ea19b1d83bb750a4ab14",
+      "bytes": 284928
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l4-l5-core-separablefit/export/filling-core.10d",
+      "sha256": "a38d7a2c2463c60ed8d015745583089f40cda3dbeece6541b28ecbe1e5af2b54",
+      "bytes": 21632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l4-l5-enucleation-separablefit/export/disc-section-source.10d",
+      "sha256": "df65a4b7bfbb8f82016c4c368b71373dab09c29272ad6fdf2bf87404fb33b5cd",
+      "bytes": 271488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l4-l5-enucleation-separablefit/export/disc.sdfb",
+      "sha256": "f175d39d22bcdd39286548190f1ed1d8f551ab49846aba3da8ddae15f644f16e",
+      "bytes": 230464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l4-l5-enucleation-separablefit/source.vibe",
+      "sha256": "c75105bfe1b3345a7d98163c13fcb9f50d51a52c2cf6c2482ab40ff8510084a0",
+      "bytes": 137559
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l4-l5-full-optic-separablefit/export/disc-section-source.10d",
+      "sha256": "1cf3167d1baa8c35ef40d354256bceb3c9501f54d7f7f02855e026bb63fd85ab",
+      "bytes": 1031744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l4-l5-full-optic-separablefit/export/disc.sdfb",
+      "sha256": "103076255493fc60da968d9e0be54707c29a4e90d6bacb0b14996827af0cb0bd",
+      "bytes": 230464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l4-l5-full-optic-separablefit/source.vibe",
+      "sha256": "8160c9b71606d179b30e4fdff06c29d8ba867dfb67841eb61a0c9c4c006e86e6",
+      "bytes": 1974215
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l4-l5-intact-separablefit/export/disc-section-source.10d",
+      "sha256": "1631a8bdf53eae05f9e599644d5b0b5e58f18d77d26ff237c5cca38d8a1cdac1",
+      "bytes": 253056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l4-l5-intact-separablefit/export/disc.sdfb",
+      "sha256": "103076255493fc60da968d9e0be54707c29a4e90d6bacb0b14996827af0cb0bd",
+      "bytes": 230464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l4-l5-intact-separablefit/source.vibe",
+      "sha256": "7fca70904ebf53effb21b50ad50d670e653e603f158ccabd7992b50365b445cb",
+      "bytes": 69089
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l5-canal-separablefit/export/l5_canal-section-source.10d",
+      "sha256": "b524cdf72a9bc07ee1d0dbd45c18d0870af07da3085d73cc0814a7a2f711e39e",
+      "bytes": 237120
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l5-canal-separablefit/export/l5_canal.sdfb",
+      "sha256": "28e9cded94f511031d9530112d1f5997ecbce6a784df54313863881501c1e5b5",
+      "bytes": 198208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l5-canal-separablefit/source.vibe",
+      "sha256": "350e4c83d41600aa5d67c5610f17879f6c2443d2c824285a5bf2b2e332d21205",
+      "bytes": 95234
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l5-s1-core-separablefit/export/filling-core.10d",
+      "sha256": "70f13a3b2462afeb24bb79eebde7f81059f27b5d1a7a0c28f8dabbde8e282e78",
+      "bytes": 21632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l5-s1-enucleation-separablefit/export/disc-section-source.10d",
+      "sha256": "a399357be905aa2043a1cb5863f9c6c542bd87e99327fddf81342295f8aca0a8",
+      "bytes": 292224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l5-s1-enucleation-separablefit/export/disc.sdfb",
+      "sha256": "f7cb8e3028edb110068abd9ed8d3ae0e3f7b9b5ae60d904c8a59233a78173478",
+      "bytes": 246592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l5-s1-enucleation-separablefit/source.vibe",
+      "sha256": "466d10692015b3d037f84d592d7cf7de482697d91cece0cb6122cb05f3a224b4",
+      "bytes": 154932
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l5-s1-full-optic-separablefit/export/disc-section-source.10d",
+      "sha256": "5fcb942146a98e07d6209c2be8727d334fe625226058fd60a66c2403d24c2577",
+      "bytes": 1047872
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l5-s1-full-optic-separablefit/export/disc.sdfb",
+      "sha256": "3c741372d75d512fdfee3716ab3b7328c38db14700a80ac27c10cec21d11481e",
+      "bytes": 246592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l5-s1-full-optic-separablefit/source.vibe",
+      "sha256": "28f63f50b8ccfab31e9ae097c4cf7f3502b357c4f658e8482ad1ccaf5107bb41",
+      "bytes": 1974215
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l5-s1-intact-separablefit/export/disc-section-source.10d",
+      "sha256": "3da8ff4e8b7d7d23864410804c56998fb817d4f38019b057590f394ac4199a26",
+      "bytes": 273792
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l5-s1-intact-separablefit/export/disc.sdfb",
+      "sha256": "3c741372d75d512fdfee3716ab3b7328c38db14700a80ac27c10cec21d11481e",
+      "bytes": 246592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-l5-s1-intact-separablefit/source.vibe",
+      "sha256": "43a54f1348e2890675b2211eb7c170db124aef49ecb1a7e7daf166474e6f282e",
+      "bytes": 86301
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-r4-separablefit-primary/export/female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2.10d",
+      "sha256": "4ec734b3936a0a212217949e6b5eb6e74505850bec486bf88b12d2265ca1f2ea",
+      "bytes": 1131712
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-r4-separablefit-primary/export/female-l4-l5-s1-sacrococcygeal-promontory-intervertebral-discs-zygapophyseal-capsules-and-bilateral-iliolumbar-sacroiliac-ligaments-skl2.sdfb",
+      "sha256": "9ada74a36467c114f4869482f418e57193c3a3ca01a5503a7538c3585ab1f4f1",
+      "bytes": 318016
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-r4-separablefit-primary/source.vibe",
+      "sha256": "63061a97d34459a5a8943b38d30de86e6c9ef62451dfd30f28cae51da8ae2a7d",
+      "bytes": 1981626
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-sacrum-canal-separablefit/export/sacrum_canal-section-source.10d",
+      "sha256": "e3946d343a332544ac869c931562e086d5ed3570690e7c693663377ac15b54d9",
+      "bytes": 402304
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-sacrum-canal-separablefit/export/sacrum_canal.sdfb",
+      "sha256": "f1947d28a12dc2f409f5efb22b2e6250e455236824455acf741695ee2b976aab",
+      "bytes": 198208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-sacrum-canal-separablefit/source.vibe",
+      "sha256": "585e4f853ab0c6648633dac06227d407130137e2d8e2d218c07d3190395d1edf",
+      "bytes": 770525
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-separablefit-pair-gross/export/pair-reference.10d",
+      "sha256": "86ac21f6baa0b0a3904320ff3945b8bff47d015cd07890c981238812bddfad91",
+      "bytes": 283584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-separablefit-pair-gross/source.vibe",
+      "sha256": "508cc844ea1101fda57bdf63794d4a20359886ab9246e8aa9168814280401b46",
+      "bytes": 1058348
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-separablefit-short-pair/export/pair-section-source.10d",
+      "sha256": "e308fa81ef5a7fe4ed8bd28015d7b8e3642025c317c397100b4447dc6255ea4c",
+      "bytes": 340864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-separablefit-short-pair/export/pair.sdfb",
+      "sha256": "e4306ff5a01c82499b52863b3997a0e83c9f2263a84c398c18ef529a74ea71b3",
+      "bytes": 225856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/native-separablefit-short-pair/source.vibe",
+      "sha256": "9fc0dbb15030fc1f9ad13efd04073b6d4b8d8ce422c5334e988d04f0daf68afb",
+      "bytes": 1059135
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/parts_diagnostics.py",
+      "sha256": "59fb9f9e9321d35e01a592ddeda46cbbb39fd462540c4cd416e02288ff42229b",
+      "bytes": 1159
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/portal_cap.py",
+      "sha256": "ba6b5bd36948da6212ed4f3c9ddc877b46d42659b4b69045a4e127908d128209",
+      "bytes": 6058
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/proofs.py",
+      "sha256": "5d9b068357193f012b5ff46ec4c3f842aa61d2baa17ebe6c0a3ce67c6de14c3c",
+      "bytes": 6851
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/release.py",
+      "sha256": "23ab95b882ea115c0a29312fcc1cbbf559e49cda3174b639c3ed412d3be6ebd5",
+      "bytes": 21726
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/routes.py",
+      "sha256": "2018404b9c26d4e2b13e6d63320d12bf3c6fe9883395eb99d88e5e815e294f2a",
+      "bytes": 5177
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/sacrum-central-canal-positive-replay-separablefit.json",
+      "sha256": "95e7b3f4fce8268cb18ade14c534b99c84808978235f8a8b8dc9ab291bbc5f86",
+      "bytes": 1870
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/sections.py",
+      "sha256": "cb2217de3af0ac7311ebf677d1411317cf01952413538666a3f43a551a5f4e93",
+      "bytes": 10170
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/selection.json",
+      "sha256": "1bcfcca4ef74ea452df7e3d88f8f834e4ebe2343d0bd2413861c525863aa027e",
+      "bytes": 10958
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/separablefit-crossings.json",
+      "sha256": "dcb62c36906bc00b49ef16cf40551f75600522eff165097369862eacd8736c1f",
+      "bytes": 2475
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/separablefit-short-compared-signed-real-exit-picks.json",
+      "sha256": "4e3d91d0926e407f6f38d0024bc9dcc92bcda6ce7c7943184902c6a81b492fdd",
+      "bytes": 15875
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/separablefit-whole-and-contact-verification.json",
+      "sha256": "d0308307b81a0c510c7c82ce75a91c2b21dcf700c25b0aab6bfae3aebaa59e55",
+      "bytes": 5231
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/separablefit.py",
+      "sha256": "65f00056db39ade6ffea10f4770fd9fdfdf8e92bdbb64ca0e7b0b645912bc2ca",
+      "bytes": 375
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/strata.py",
+      "sha256": "0d917135f75f07d6165346f80756e8986580497dca88bd8562f46b086af34b59",
+      "bytes": 4920
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/supervisor/independent-separablefit-short-native-compartment-caps.json",
+      "sha256": "c3634c1bc397ccc952041b784bdc9e3393f2e07b2c23eeceb44a541c033ff97d",
+      "bytes": 6442
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/target-reviews.json",
+      "sha256": "8ddc219ef384be5d4c7fa80d207b92d31d8de7a6a988dbc40ffc3db1502e97fa",
+      "bytes": 17967
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/two-native-disc-interfaces-separablefit.json",
+      "sha256": "79922dc3d8af956094bc83d252733773ddb889fabc06fe2b9068c0d673cd7aac",
+      "bytes": 6076
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/verification.py",
+      "sha256": "1777c2b799e5993f724a023879a668aae8ee44571b2ce0488415701e9e00df0f",
+      "bytes": 964
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/ax-lumbosacral-iliolumbar-r4/whole_contact_verification.py",
+      "sha256": "c5dbf8303793996a4c978775e52265f8bd7f89d860717e18c9a6ca277d26fba8",
+      "bytes": 4945
+    }
+  ]
+}
